@@ -5,13 +5,13 @@ This repository hosts the ongoing development of a high-efficiency, two-channel 
 
 Key highlights:
 
-2 × 700 W output per channel (both channels driven) 
-Minimum load: 2.7 Ω
-Real-time voltage and current monitoring
-Audio and logic trigger inputs
-Auxiliary power output
-Standby mode and universal mains with active Power Factor Correction
-Flexible mechanical mounting
+- 2 × 700 W output per channel (both channels driven) 
+- Minimum load: 2.7 Ω
+- Real-time voltage and current monitoring
+- Audio and logic trigger inputs
+  Auxiliary power output
+- Standby mode and universal mains with active Power Factor Correction
+- Flexible mechanical mounting
 
 The repository will be updated with full design files once the project is ready.
 
